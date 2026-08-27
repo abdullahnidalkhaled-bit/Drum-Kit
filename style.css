@@ -1,0 +1,153 @@
+/* Google Font */
+@import url("https://fonts.googleapis.com/css2?family=Arvo:wght@400;700&display=swap");
+
+/* Reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Body */
+body {
+    font-family: "Arvo", serif;
+    min-height: 100vh;
+    background: linear-gradient(135deg, #141e30, #243b55);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: white;
+    flex-direction: column;
+    overflow-x: hidden;
+}
+
+/* Main Container */
+.container {
+    text-align: center;
+    width: 100%;
+    max-width: 900px;
+    padding: 30px;
+}
+
+/* Title */
+#title {
+    font-size: 4rem;
+    margin-bottom: 50px;
+    color: #fff;
+    text-shadow:
+        0 0 10px #00d9ff,
+        0 0 20px #00d9ff,
+        0 0 40px #00d9ff;
+}
+
+/* Drum Set */
+.set {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 25px;
+}
+
+/* Drum Buttons */
+.drum {
+    width: 120px;
+    height: 120px;
+    border: none;
+    border-radius: 20px;
+    font-size: 3rem;
+    font-weight: bold;
+    text-transform: uppercase;
+    cursor: pointer;
+    color: white;
+    background: linear-gradient(145deg, #2f80ed, #56ccf2);
+    box-shadow:
+        0 10px 20px rgba(0,0,0,.35),
+        inset 0 2px 6px rgba(255,255,255,.3);
+    transition: all .25s ease;
+}
+
+/* Hover */
+.drum:hover {
+    transform: translateY(-8px) scale(1.08);
+    box-shadow:
+        0 15px 35px rgba(0, 217, 255, .5),
+        0 0 20px rgba(0,217,255,.6);
+}
+
+/* Click */
+.drum:active {
+    transform: scale(0.95);
+    box-shadow: 0 5px 10px rgba(0,0,0,.4);
+}
+
+.drumClick {
+    transform: scale(0.95);
+    box-shadow: 0 5px 10px rgba(0,0,0,.4);
+    transform: translateY(-8px) scale(1.08);
+    box-shadow:
+        0 15px 35px rgba(0, 217, 255, .5),
+        0 0 20px rgba(0,217,255,.6);
+}
+
+/* Individual Colors */
+.w {
+    background: linear-gradient(135deg, #ff512f, #dd2476);
+}
+
+.a {
+    background: linear-gradient(135deg, #00c6ff, #0072ff);
+}
+
+.s {
+    background: linear-gradient(135deg, #11998e, #38ef7d);
+}
+
+.d {
+    background: linear-gradient(135deg, #f7971e, #ffd200);
+    color: #222;
+}
+
+.j {
+    background: linear-gradient(135deg, #8e2de2, #4a00e0);
+}
+
+.k {
+    background: linear-gradient(135deg, #fc466b, #3f5efb);
+}
+
+.l {
+    background: linear-gradient(135deg, #00b09b, #96c93d);
+    color: #222;
+}
+
+/* Animation Class */
+.pressed {
+    transform: scale(0.92);
+    opacity: 0.8;
+    box-shadow: 0 0 25px white;
+}
+
+/* Footer */
+footer {
+    margin-top: 40px;
+    color: rgba(255,255,255,.7);
+    font-size: 1rem;
+    letter-spacing: 1px;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    #title {
+        font-size: 2.8rem;
+    }
+
+    .drum {
+        width: 90px;
+        height: 90px;
+        font-size: 2rem;
+    }
+
+    .set {
+        gap: 15px;
+    }
+}
